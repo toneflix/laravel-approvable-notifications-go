@@ -5,7 +5,7 @@ A [Laravel Go](https://laravel.com/go) package for database notifications that u
 ## Requirements
 
 - Go 1.27 or newer
-- `go.laravel.com` v0.1
+- `go.laravel.com` v0.2
 
 ## Installation
 
